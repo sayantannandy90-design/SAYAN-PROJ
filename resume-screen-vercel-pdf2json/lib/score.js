@@ -1,0 +1,1 @@
+export function scoreResume(){return {score:50,matched:[],missing:[],tokens:0,resumeWords:0,topSummary:[]};}
